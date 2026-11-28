@@ -1,0 +1,35 @@
+{
+  "document": {
+    "document_id": "synthetic-paper-001",
+    "blocks": [
+      {
+        "block_id": "p1_b1",
+        "page": 1,
+        "order": 0,
+        "section": "Introduction",
+        "text": "We study classification of connected samples with a graph neural network (GNN). A graph neural network updates node representations using information from neighboring nodes."
+      },
+      {
+        "block_id": "p2_b1",
+        "page": 2,
+        "order": 1,
+        "section": "Method",
+        "text": "Our GNN uses message passing. At each iteration, a node aggregates messages from its neighbors and updates its representation."
+      },
+      {
+        "block_id": "p3_b1",
+        "page": 3,
+        "order": 2,
+        "section": "Experiments",
+        "text": "The GNN is evaluated on a node classification task. Removing neighbor aggregation reduces accuracy on this synthetic benchmark."
+      }
+    ]
+  },
+  "selection": {
+    "document_id": "synthetic-paper-001",
+    "block_id": "p2_b1",
+    "selected_text": "GNN",
+    "start": 4,
+    "end": 7
+  }
+}

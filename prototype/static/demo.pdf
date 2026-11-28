@@ -1,0 +1,110 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 664 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 72 720 Tm
+(Context-Aware Term Explanation for Scientific Papers) Tj
+/F1 11 Tf
+1 0 0 1 72 694 Tm
+(Demo document - synthetic, generated for the reader sandbox.) Tj
+/F2 14 Tf
+1 0 0 1 72 674 Tm
+(1 Introduction) Tj
+/F1 11 Tf
+1 0 0 1 72 648 Tm
+(We study classification of connected samples with a graph neural network \(GNN\).) Tj
+/F1 11 Tf
+1 0 0 1 72 628 Tm
+(A graph neural network updates node representations using information from) Tj
+/F1 11 Tf
+1 0 0 1 72 608 Tm
+(neighboring nodes. This paper asks how such a model behaves on small graphs.) Tj
+/F1 11 Tf
+1 0 0 1 72 588 Tm
+(The term message passing is used throughout the method section.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 455 >>
+stream
+BT
+/F2 14 Tf
+1 0 0 1 72 720 Tm
+(2 Method) Tj
+/F1 11 Tf
+1 0 0 1 72 694 Tm
+(Our GNN uses message passing. At each iteration, a node aggregates messages) Tj
+/F1 11 Tf
+1 0 0 1 72 674 Tm
+(from its neighbors and updates its representation. Aggregation is permutation) Tj
+/F1 11 Tf
+1 0 0 1 72 654 Tm
+(invariant, and the readout is a mean over all node embeddings.) Tj
+/F1 11 Tf
+1 0 0 1 72 634 Tm
+(We use a two-layer architecture with a hidden size of 64.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 361 >>
+stream
+BT
+/F2 14 Tf
+1 0 0 1 72 720 Tm
+(3 Experiments) Tj
+/F1 11 Tf
+1 0 0 1 72 694 Tm
+(The GNN is evaluated on a node classification task. Removing neighbor) Tj
+/F1 11 Tf
+1 0 0 1 72 674 Tm
+(aggregation reduces accuracy, which suggests that message passing matters.) Tj
+/F1 11 Tf
+1 0 0 1 72 654 Tm
+(All numbers in this demo are synthetic and should not be cited.) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000279 00000 n 
+0000000993 00000 n 
+0000001129 00000 n 
+0000001634 00000 n 
+0000001770 00000 n 
+0000002181 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+2318
+%%EOF
